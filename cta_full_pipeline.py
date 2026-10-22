@@ -6,6 +6,7 @@ import time
 import pandas as pd
 
 
+import embedder
 from functions import get_config, get_prot_avg_cols, get_domains, run_top_k_exp, cell_index_matching, has_duplicates, both_embs
 from embedder import Embedder
 from functions_for_cell_index_macthing import header_cell_dict
@@ -148,7 +149,9 @@ def main():
             dom_list = None
         
 
-        embedding, col_data = embedder.get_embedding(df_GT, gt_row)
+        #embedding, col_data = embedder.get_embedding(df_GT, gt_row, adapt=True)
+        raw_embedding, col_data = embedder.get_embedding(df_GT, gt_row, adapt=False)
+        embedding = embedder._apply_adapter(raw_embedding)
 
         best_attr = ""
         topk_string = run_top_k_exp(K, embedding, prot_dict,df_pred, gt_row, best_attr, DOM_RES, dom_list)
@@ -169,8 +172,11 @@ def main():
                 embedding = both_embs(EMBEDDING_MODEL, AVG, gt_row, col_data, embedding)
 
             best_attr1 = best_attr
-            pred_label = model.run_catboost_inference(embedding, tab_name, col_num, topk_string)
+            pred_label = model.run_catboost_inference(raw_embedding, tab_name, col_num, topk_string)
             best_attr1 = pred_label
+
+            #this overides the catboost prediction
+            #best_attr1 = best_attr
                 
         best_attr = best_attr1
 

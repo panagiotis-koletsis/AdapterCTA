@@ -48,7 +48,7 @@ def process_data():
             iteration += 1
 
             
-            embedding, col_data = embedder.get_embedding(df, gt_row)
+            embedding, col_data = embedder.get_embedding(df, gt_row, adapt=False)
             has_dups = has_duplicates(col_data)
             #print(has_dups)
  
