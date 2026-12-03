@@ -1,6 +1,6 @@
 Starting Initalization...
-/home/kpanag/vscode/cta_full_pipeline/catboost/model/CatBoost_ROUND2_embeddinggemma2-q4:latest_AVG-True.cbm
-Loaded adapter: /home/kpanag/vscode/cta_full_pipeline/adapter/combined_adapter.pt
+/home/kpanag/vscode/cta_full_pipeline/catboost/model/CatBoost_ROUND2_snowflake-arctic-embed2:568m_AVG-True.cbm
+Loaded adapter: /home/kpanag/vscode/cta_full_pipeline/SOTABV2forSemTab2023/CTA-SCH-R2/supplementary_files/combined_adapter_snowflake-arctic-embed2:568m_AVG-True.pt
 Processed 100/1112 rows
 Processed 200/1112 rows
 Processed 300/1112 rows
@@ -12,95 +12,8 @@ Processed 800/1112 rows
 Processed 900/1112 rows
 Processed 1000/1112 rows
 Processed 1100/1112 rows
-+++ 0
-/home/kpanag/vscode/cta_full_pipeline/venv/lib/python3.12/site-packages/sklearn/metrics/_classification.py:1879: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
++++ 2
+/home/kpanag/vscode/cta_full_pipeline/venv/lib/python3.12/site-packages/sklearn/metrics/_classification.py:1879: UndefinedMetricWarning: Recall is ill-defined and being set to 0.0 in labels with no true samples. Use `zero_division` parameter to control this behavior.
   _warn_prf(average, modifier, f"{metric.capitalize()} is", result.shape[0])
-/home/kpanag/vscode/cta_full_pipeline/venv/lib/python3.12/site-packages/sklearn/metrics/_classification.py:1879: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
-  _warn_prf(average, modifier, f"{metric.capitalize()} is", result.shape[0])
-/home/kpanag/vscode/cta_full_pipeline/venv/lib/python3.12/site-packages/sklearn/metrics/_classification.py:1879: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
-  _warn_prf(average, modifier, f"{metric.capitalize()} is", result.shape[0])
-
-F1-scores per class:
-Class: CreativeWork/name    | Precision: 0.7857 | Recall: 0.6111 | F1-score: 0.6875
-Class: Person/name          | Precision: 0.8261 | Recall: 0.7917 | F1-score: 0.8085
-Class: Language             | Precision: 1.0000 | Recall: 0.9167 | F1-score: 0.9565
-Class: CreativeWork         | Precision: 0.0000 | Recall: 0.0000 | F1-score: 0.0000
-Class: telephone            | Precision: 0.8667 | Recall: 1.0000 | F1-score: 0.9286
-Class: Organization         | Precision: 0.5200 | Recall: 0.6500 | F1-score: 0.5778
-Class: DateTime             | Precision: 1.0000 | Recall: 0.9000 | F1-score: 0.9474
-Class: Number               | Precision: 0.5833 | Recall: 0.7000 | F1-score: 0.6364
-Class: Boolean              | Precision: 1.0000 | Recall: 0.9000 | F1-score: 0.9474
-Class: Date                 | Precision: 0.9474 | Recall: 1.0000 | F1-score: 0.9730
-Class: Hotel/description    | Precision: 1.0000 | Recall: 0.9000 | F1-score: 0.9474
-Class: Time                 | Precision: 1.0000 | Recall: 0.8333 | F1-score: 0.9091
-Class: LocationFeatureSpecification | Precision: 1.0000 | Recall: 0.9091 | F1-score: 0.9524
-Class: Hotel/name           | Precision: 1.0000 | Recall: 1.0000 | F1-score: 1.0000
-Class: priceRange           | Precision: 1.0000 | Recall: 0.9615 | F1-score: 0.9804
-Class: PostalAddress        | Precision: 1.0000 | Recall: 0.6667 | F1-score: 0.8000
-Class: Country              | Precision: 1.0000 | Recall: 0.9259 | F1-score: 0.9615
-Class: addressLocality      | Precision: 0.8235 | Recall: 0.5600 | F1-score: 0.6667
-Class: paymentAccepted      | Precision: 1.0000 | Recall: 1.0000 | F1-score: 1.0000
-Class: openingHours         | Precision: 1.0000 | Recall: 1.0000 | F1-score: 1.0000
-Class: streetAddress        | Precision: 0.7222 | Recall: 0.9286 | F1-score: 0.8125
-Class: Photograph           | Precision: 1.0000 | Recall: 0.2000 | F1-score: 0.3333
-Class: postalCode           | Precision: 1.0000 | Recall: 1.0000 | F1-score: 1.0000
-Class: CoordinateAT         | Precision: 1.0000 | Recall: 1.0000 | F1-score: 1.0000
-Class: Review               | Precision: 0.9231 | Recall: 0.9231 | F1-score: 0.9231
-Class: MonetaryAmount       | Precision: 1.0000 | Recall: 1.0000 | F1-score: 1.0000
-Class: workHours            | Precision: 1.0000 | Recall: 1.0000 | F1-score: 1.0000
-Class: JobPosting/description | Precision: 0.9091 | Recall: 0.9091 | F1-score: 0.9091
-Class: EducationalOccupationalCredential | Precision: 0.7857 | Recall: 0.9167 | F1-score: 0.8462
-Class: CategoryCode         | Precision: 0.9333 | Recall: 0.9333 | F1-score: 0.9333
-Class: OccupationalExperienceRequirements | Precision: 0.8750 | Recall: 0.5833 | F1-score: 0.7000
-Class: JobPosting/name      | Precision: 0.8182 | Recall: 0.8182 | F1-score: 0.8182
-Class: IdentifierAT         | Precision: 0.7500 | Recall: 0.8000 | F1-score: 0.7742
-Class: currency             | Precision: 1.0000 | Recall: 1.0000 | F1-score: 1.0000
-Class: Museum/name          | Precision: 1.0000 | Recall: 1.0000 | F1-score: 1.0000
-Class: addressRegion        | Precision: 0.5882 | Recall: 1.0000 | F1-score: 0.7407
-Class: MusicRecording/name  | Precision: 0.8750 | Recall: 0.9333 | F1-score: 0.9032
-Class: MusicAlbum/name      | Precision: 0.7778 | Recall: 0.8235 | F1-score: 0.8000
-Class: MusicArtistAT        | Precision: 0.8571 | Recall: 0.8000 | F1-score: 0.8276
-Class: price                | Precision: 0.5909 | Recall: 0.8125 | F1-score: 0.6842
-Class: Place/name           | Precision: 0.2453 | Recall: 0.8125 | F1-score: 0.3768
-Class: DayOfWeek            | Precision: 1.0000 | Recall: 1.0000 | F1-score: 1.0000
-Class: ItemList             | Precision: 1.0000 | Recall: 1.0000 | F1-score: 1.0000
-Class: Energy               | Precision: 1.0000 | Recall: 1.0000 | F1-score: 1.0000
-Class: Recipe/name          | Precision: 1.0000 | Recall: 1.0000 | F1-score: 1.0000
-Class: QuantitativeValue    | Precision: 1.0000 | Recall: 0.9000 | F1-score: 0.9474
-Class: Recipe/description   | Precision: 1.0000 | Recall: 1.0000 | F1-score: 1.0000
-Class: RestrictedDiet       | Precision: 1.0000 | Recall: 1.0000 | F1-score: 1.0000
-Class: Duration             | Precision: 0.8000 | Recall: 1.0000 | F1-score: 0.8889
-Class: Mass                 | Precision: 1.0000 | Recall: 1.0000 | F1-score: 1.0000
-Class: Restaurant/name      | Precision: 1.0000 | Recall: 0.5500 | F1-score: 0.7097
-Class: URL                  | Precision: 0.5500 | Recall: 1.0000 | F1-score: 0.7097
-Class: SportsTeam           | Precision: 0.9000 | Recall: 0.9000 | F1-score: 0.9000
-Class: SportsEvent/name     | Precision: 1.0000 | Recall: 0.8182 | F1-score: 0.9000
-Class: EventAttendanceModeEnumeration | Precision: 1.0000 | Recall: 1.0000 | F1-score: 1.0000
-Class: TVEpisode/name       | Precision: 1.0000 | Recall: 0.9000 | F1-score: 0.9474
-Class: CreativeWorkSeries   | Precision: 0.9000 | Recall: 0.9000 | F1-score: 0.9000
-Class: Book/name            | Precision: 0.9231 | Recall: 1.0000 | F1-score: 0.9600
-Class: Book/description     | Precision: 1.0000 | Recall: 0.9091 | F1-score: 0.9524
-Class: OfferItemCondition   | Precision: 1.0000 | Recall: 1.0000 | F1-score: 1.0000
-Class: ItemAvailability     | Precision: 1.0000 | Recall: 1.0000 | F1-score: 1.0000
-Class: BookFormatType       | Precision: 1.0000 | Recall: 1.0000 | F1-score: 1.0000
-Class: Event/description    | Precision: 1.0000 | Recall: 0.7500 | F1-score: 0.8571
-Class: Event/name           | Precision: 0.7333 | Recall: 1.0000 | F1-score: 0.8462
-Class: category             | Precision: 0.8667 | Recall: 0.9286 | F1-score: 0.8966
-Class: EventStatusType      | Precision: 1.0000 | Recall: 1.0000 | F1-score: 1.0000
-Class: email                | Precision: 1.0000 | Recall: 0.9000 | F1-score: 0.9474
-Class: LocalBusiness/name   | Precision: 1.0000 | Recall: 0.5833 | F1-score: 0.7368
-Class: Movie/description    | Precision: 0.9000 | Recall: 0.8182 | F1-score: 0.8571
-Class: Movie/name           | Precision: 0.8750 | Recall: 1.0000 | F1-score: 0.9333
-Class: Rating               | Precision: 1.0000 | Recall: 0.9000 | F1-score: 0.9474
-Class: GenderType           | Precision: 1.0000 | Recall: 1.0000 | F1-score: 1.0000
-Class: Distance             | Precision: 0.8824 | Recall: 0.7143 | F1-score: 0.7895
-Class: weight               | Precision: 0.9231 | Recall: 0.8571 | F1-score: 0.8889
-Class: Product/description  | Precision: 1.0000 | Recall: 0.8125 | F1-score: 0.8966
-Class: Brand                | Precision: 1.0000 | Recall: 1.0000 | F1-score: 1.0000
-Class: ProductModel         | Precision: 1.0000 | Recall: 0.7000 | F1-score: 0.8235
-Class: unitCode             | Precision: 1.0000 | Recall: 1.0000 | F1-score: 1.0000
-Class: Product/name         | Precision: 0.9474 | Recall: 0.9474 | F1-score: 0.9474
-Class: unitText             | Precision: 1.0000 | Recall: 1.0000 | F1-score: 1.0000
-{'macro_f1': 0.8780738550799414, 'micro_f1': 0.8723021582733813, 'precision': 0.9025567726733887, 'recall': 0.8776096649774088, 'per_class_f1': {'CreativeWork/name': np.float64(0.6875), 'Person/name': np.float64(0.8085106382978723), 'Language': np.float64(0.9565217391304348), 'CreativeWork': np.float64(0.0), 'telephone': np.float64(0.9285714285714286), 'Organization': np.float64(0.5777777777777777), 'DateTime': np.float64(0.9473684210526315), 'Number': np.float64(0.6363636363636364), 'Boolean': np.float64(0.9473684210526315), 'Date': np.float64(0.972972972972973), 'Hotel/description': np.float64(0.9473684210526315), 'Time': np.float64(0.9090909090909091), 'LocationFeatureSpecification': np.float64(0.9523809523809523), 'Hotel/name': np.float64(1.0), 'priceRange': np.float64(0.9803921568627451), 'PostalAddress': np.float64(0.8), 'Country': np.float64(0.9615384615384616), 'addressLocality': np.float64(0.6666666666666666), 'paymentAccepted': np.float64(1.0), 'openingHours': np.float64(1.0), 'streetAddress': np.float64(0.8125), 'Photograph': np.float64(0.3333333333333333), 'postalCode': np.float64(1.0), 'CoordinateAT': np.float64(1.0), 'Review': np.float64(0.9230769230769231), 'MonetaryAmount': np.float64(1.0), 'workHours': np.float64(1.0), 'JobPosting/description': np.float64(0.9090909090909091), 'EducationalOccupationalCredential': np.float64(0.8461538461538461), 'CategoryCode': np.float64(0.9333333333333333), 'OccupationalExperienceRequirements': np.float64(0.7), 'JobPosting/name': np.float64(0.8181818181818182), 'IdentifierAT': np.float64(0.7741935483870968), 'currency': np.float64(1.0), 'Museum/name': np.float64(1.0), 'addressRegion': np.float64(0.7407407407407407), 'MusicRecording/name': np.float64(0.9032258064516129), 'MusicAlbum/name': np.float64(0.8), 'MusicArtistAT': np.float64(0.8275862068965517), 'price': np.float64(0.6842105263157895), 'Place/name': np.float64(0.37681159420289856), 'DayOfWeek': np.float64(1.0), 'ItemList': np.float64(1.0), 'Energy': np.float64(1.0), 'Recipe/name': np.float64(1.0), 'QuantitativeValue': np.float64(0.9473684210526315), 'Recipe/description': np.float64(1.0), 'RestrictedDiet': np.float64(1.0), 'Duration': np.float64(0.8888888888888888), 'Mass': np.float64(1.0), 'Restaurant/name': np.float64(0.7096774193548387), 'URL': np.float64(0.7096774193548387), 'SportsTeam': np.float64(0.9), 'SportsEvent/name': np.float64(0.9), 'EventAttendanceModeEnumeration': np.float64(1.0), 'TVEpisode/name': np.float64(0.9473684210526315), 'CreativeWorkSeries': np.float64(0.9), 'Book/name': np.float64(0.96), 'Book/description': np.float64(0.9523809523809523), 'OfferItemCondition': np.float64(1.0), 'ItemAvailability': np.float64(1.0), 'BookFormatType': np.float64(1.0), 'Event/description': np.float64(0.8571428571428571), 'Event/name': np.float64(0.8461538461538461), 'category': np.float64(0.896551724137931), 'EventStatusType': np.float64(1.0), 'email': np.float64(0.9473684210526315), 'LocalBusiness/name': np.float64(0.7368421052631579), 'Movie/description': np.float64(0.8571428571428571), 'Movie/name': np.float64(0.9333333333333333), 'Rating': np.float64(0.9473684210526315), 'GenderType': np.float64(1.0), 'Distance': np.float64(0.7894736842105263), 'weight': np.float64(0.8888888888888888), 'Product/description': np.float64(0.896551724137931), 'Brand': np.float64(1.0), 'ProductModel': np.float64(0.8235294117647058), 'unitCode': np.float64(1.0), 'Product/name': np.float64(0.9473684210526315), 'unitText': np.float64(1.0)}}
-Evaluation Results: {'macro_f1': 0.8780738550799414, 'micro_f1': 0.8723021582733813, 'precision': 0.9025567726733887, 'recall': 0.8776096649774088}
-Total execution time: 557.62 seconds
+Evaluation Results: {'macro_f1': 0.8880027165663815, 'micro_f1': 0.9109712230215827, 'precision': 0.9073041015422697, 'recall': 0.888478149394577}
+Total execution time: 658.67 seconds

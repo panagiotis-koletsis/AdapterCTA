@@ -45,7 +45,12 @@ class CatBoostInference:
             top_k_string,
             self.le
         ) 
+        
+
         pred_label = self.le.inverse_transform([pred_idx])[0]
+        pred_pct = proba[pred_idx] * 100
+
+        #print("catboost", pred_pct, pred_label)
         return pred_label
         
         pass

@@ -147,10 +147,11 @@ class Embedder:
 
         self.DEVICE = "cuda" if torch.cuda.is_available() else "cpu"
 
-        self.ADAPTER_PATH = Path(
-            "/home/kpanag/vscode/cta_full_pipeline/adapter"
-            "/combined_adapter.pt"
-        )
+        # self.ADAPTER_PATH = Path(
+        #     "/home/kpanag/vscode/cta_full_pipeline/adapter"
+        #     "/combined_adapter.pt"
+        # )
+        self.ADAPTER_PATH = config["BASE_PATH"] / f"CTA-SCH-R{config['ROUND']}/supplementary_files/combined_adapter_{config['EMBEDDING_MODEL']}_AVG-{config['AVG']}.pt"
 
         self.adapter = self._load_adapter()
 
@@ -228,10 +229,18 @@ class Embedder:
                 f"{e} and gt_row {gt_row}"
             )
 
-            dimension = 1024 if (
-                self.EMBEDDING_MODEL
-                == "snowflake-arctic-embed2:568m"
-            ) else 768
+            # dimension = 1024 if (
+            #     self.EMBEDDING_MODEL
+            #     == "snowflake-arctic-embed2:568m"
+            #     or self.EMBEDDING_MODEL
+            #     == "bge-m3:567m"
+            # ) else 768
+            if self.EMBEDDING_MODEL in ("snowflake-arctic-embed2:568m", "bge-m3:567m"):
+                dimension = 1024
+            elif self.EMBEDDING_MODEL == "qwen3-embedding:4b":
+                dimension = 2560
+            else:
+                dimension = 768
 
             embedding = [0.0] * dimension
 
